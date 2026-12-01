@@ -32,7 +32,7 @@ class MaintenancePlan(models.Model):
         if self.equipment_id.status == 'retired':
             raise UserError('Retired equipment cannot receive maintenance requests.')
 
-        request = self.env['gearguard.request'].create({}
+        request = self.env['gearguard.request'].create({
             'subject': 'Preventive Maintenance: %s' % self.name,
             'equipment_id': self.equipment_id.id,
             'scheduled_date': self.next_run_date,

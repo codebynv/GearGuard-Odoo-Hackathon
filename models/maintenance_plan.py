@@ -52,6 +52,11 @@ class MaintenancePlan(models.Model):
     @api.model
     def cron_generate_due_requests(self):
         today = fields.Date.context_today(self)
-        for plan in self.search([('active', '=', True), ('next_run_date', '<=', today)]):
+        for plan in self.search([
+            ('active', '=', True),
+            ('next_run_date', '<=', today),
+            ('equipment_id.active', '=', True),
+            ('equipment_id.status', '!=', 'retired'),
+        ]):
             plan.action_generate_request()
         return True

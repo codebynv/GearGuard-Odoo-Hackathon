@@ -20,6 +20,12 @@ class MaintenanceRequest(models.Model):
     resolution = fields.Text(string='Resolution / Work Done')
     is_overdue = fields.Boolean(string='Overdue', compute='_compute_is_overdue', search='_search_is_overdue')
 
+    @api.constrains('subject')
+    def _check_subject(self):
+        for record in self:
+            if not record.subject or not record.subject.strip():
+                raise ValidationError('Maintenance request subject cannot be empty or whitespace.')
+
     @api.constrains('scheduled_date', 'request_date')
     def _check_dates(self):
         for record in self:

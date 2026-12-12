@@ -292,7 +292,6 @@ Built for the **Odoo × Adani University Hackathon**.
 | Role | Member |
 |---|---|
 | Team Leader | **Nirav Vala** |
-| Team Member | **Shruti Soni** |
 
 ## 📌 Project Status
 

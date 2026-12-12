@@ -307,3 +307,15 @@ Core equipment management, maintenance workflow, preventive scheduling, automati
 **GearGuard**
 
 </div>
+
+## Maintenance workflow verification
+
+When modifying maintenance workflows, validate the full state transition rather than checking only the form:
+
+- Confirm that a new request starts in the expected initial state.
+- Verify that only permitted transitions can move a request forward or cancel it.
+- Check that equipment status stays synchronized with the request lifecycle.
+- Test invalid schedule dates and incomplete repair details.
+- Confirm that preventive schedules do not create duplicate requests for the same due cycle.
+
+Record the Odoo version and any required module dependencies when documenting setup changes.

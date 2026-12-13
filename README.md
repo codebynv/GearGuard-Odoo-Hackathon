@@ -318,3 +318,15 @@ When modifying maintenance workflows, validate the full state transition rather 
 - Confirm that preventive schedules do not create duplicate requests for the same due cycle.
 
 Record the Odoo version and any required module dependencies when documenting setup changes.
+
+## Preventive scheduling edge cases
+
+When changing preventive maintenance automation, review the schedule boundary conditions as well as the normal due-date path:
+
+- Check plans whose next due date is today, in the past, or still in the future.
+- Confirm the recurrence interval advances from the intended reference date.
+- Ensure a repeated cron execution does not create a second request for the same plan and due cycle.
+- Verify archived or inactive equipment is handled according to the business rule.
+- Check that a failed request creation does not silently advance the plan and skip the maintenance cycle.
+
+These checks help keep scheduled maintenance predictable across repeated scheduler runs.

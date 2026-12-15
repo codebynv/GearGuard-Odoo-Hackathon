@@ -330,3 +330,13 @@ When changing preventive maintenance automation, review the schedule boundary co
 - Check that a failed request creation does not silently advance the plan and skip the maintenance cycle.
 
 These checks help keep scheduled maintenance predictable across repeated scheduler runs.
+
+## Access-control review scenarios
+
+When changing GearGuard menus, models, or actions, verify permissions at the model and record-operation level:
+
+- Check that each custom model has the intended access-control entry.
+- Verify that users without the required group cannot open restricted menus or call model methods directly.
+- Confirm that create, read, write, and unlink permissions match the maintenance workflow.
+- Test access through both the UI and a direct ORM operation.
+- Review newly added fields and related records for unintended exposure through views or exports.

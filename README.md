@@ -340,3 +340,7 @@ When changing GearGuard menus, models, or actions, verify permissions at the mod
 - Confirm that create, read, write, and unlink permissions match the maintenance workflow.
 - Test access through both the UI and a direct ORM operation.
 - Review newly added fields and related records for unintended exposure through views or exports.
+
+## Maintenance data consistency review
+
+When reviewing maintenance records, compare the equipment status with its linked open requests and the latest completed repair. Check date boundaries for due and overdue items, and verify that preventive jobs do not create duplicate requests for the same plan and cycle.

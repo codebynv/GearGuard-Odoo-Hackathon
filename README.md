@@ -344,3 +344,7 @@ When changing GearGuard menus, models, or actions, verify permissions at the mod
 ## Maintenance data consistency review
 
 When reviewing maintenance records, compare the equipment status with its linked open requests and the latest completed repair. Check date boundaries for due and overdue items, and verify that preventive jobs do not create duplicate requests for the same plan and cycle.
+
+## Maintenance workflow audit
+
+Trace one maintenance request from creation through completion and verify each transition against the equipment state. Check that cancelled requests do not leave equipment marked as under maintenance and that repair completion records a useful resolution.

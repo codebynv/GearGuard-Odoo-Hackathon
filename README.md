@@ -348,3 +348,7 @@ When reviewing maintenance records, compare the equipment status with its linked
 ## Maintenance workflow audit
 
 Trace one maintenance request from creation through completion and verify each transition against the equipment state. Check that cancelled requests do not leave equipment marked as under maintenance and that repair completion records a useful resolution.
+
+## Maintenance workflow audit
+
+Trace one maintenance request from creation through completion and verify each transition against the equipment state. Check that cancelled requests do not leave equipment marked as under maintenance and that repair completion records a useful resolution.

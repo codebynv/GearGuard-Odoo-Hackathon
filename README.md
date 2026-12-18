@@ -352,3 +352,7 @@ Trace one maintenance request from creation through completion and verify each t
 ## Maintenance workflow audit
 
 Trace one maintenance request from creation through completion and verify each transition against the equipment state. Check that cancelled requests do not leave equipment marked as under maintenance and that repair completion records a useful resolution.
+
+## Maintenance notification checks
+
+For maintenance reminders, verify the recipient, linked equipment, request status, and due date before sending. Check that repeated scheduler runs do not send duplicate notifications and that cancelled or completed requests are excluded where appropriate.

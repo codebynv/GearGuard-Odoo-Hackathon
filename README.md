@@ -356,3 +356,14 @@ Trace one maintenance request from creation through completion and verify each t
 ## Maintenance notification checks
 
 For maintenance reminders, verify the recipient, linked equipment, request status, and due date before sending. Check that repeated scheduler runs do not send duplicate notifications and that cancelled or completed requests are excluded where appropriate.
+
+## Maintenance completion record
+
+A maintenance request should leave a useful record after work is closed:
+
+- Identify the asset and the request being resolved.
+- Record the reported symptom and the corrective work performed.
+- Capture the completion outcome and any follow-up action still required.
+- Ensure the request status and asset availability tell a consistent story.
+- Preserve the technician and relevant dates for later operational review.
+- Avoid treating an incomplete repair as a successful resolution.

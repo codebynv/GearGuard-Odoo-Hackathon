@@ -367,3 +367,14 @@ A maintenance request should leave a useful record after work is closed:
 - Ensure the request status and asset availability tell a consistent story.
 - Preserve the technician and relevant dates for later operational review.
 - Avoid treating an incomplete repair as a successful resolution.
+
+## Asset lifecycle review
+
+Review how an equipment record moves through its operational lifecycle:
+
+- Confirm each asset has a stable identifier and enough descriptive information to distinguish similar equipment.
+- Check that location and department changes are reflected consistently wherever the asset is referenced.
+- Define which lifecycle states allow maintenance requests or operational assignment.
+- Preserve historical maintenance records when an asset is retired or archived.
+- Prevent accidental reuse of an identifier that belongs to another asset.
+- Make lifecycle changes traceable for later audits.

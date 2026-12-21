@@ -378,3 +378,14 @@ Review how an equipment record moves through its operational lifecycle:
 - Preserve historical maintenance records when an asset is retired or archived.
 - Prevent accidental reuse of an identifier that belongs to another asset.
 - Make lifecycle changes traceable for later audits.
+
+## Maintenance priority and escalation review
+
+Review how urgency is represented from request creation through assignment:
+
+- Define what makes a request low, normal, high, or urgent.
+- Check whether priority changes are visible to the responsible technician.
+- Identify conditions that should trigger escalation when work remains unresolved.
+- Preserve the reason and actor when a priority is changed.
+- Ensure overdue status does not silently replace the original priority.
+- Verify that operational summaries distinguish urgent open work from routine backlog.

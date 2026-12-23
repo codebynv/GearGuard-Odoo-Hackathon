@@ -394,3 +394,8 @@ Review how urgency is represented from request creation through assignment:
 ## Spare Parts and Warranty Tracking
 
 For each maintainable asset, capture part number, compatible equipment, supplier, warranty period, and reorder threshold. Keep stock movements auditable and distinguish a warranty-covered replacement from a normal spare-parts issue. Validate that part usage can be traced to the related maintenance request.
+
+
+## Vendor Service Workflow
+
+Track vendor service requests with the affected asset, reported issue, assigned vendor, expected response, and completion evidence. Make status transitions explicit and retain the service outcome and cost against the asset history. Prevent duplicate active requests for the same unresolved issue.

@@ -399,3 +399,8 @@ For each maintainable asset, capture part number, compatible equipment, supplier
 ## Vendor Service Workflow
 
 Track vendor service requests with the affected asset, reported issue, assigned vendor, expected response, and completion evidence. Make status transitions explicit and retain the service outcome and cost against the asset history. Prevent duplicate active requests for the same unresolved issue.
+
+
+## Maintenance Cost Tracking
+
+Record labor, parts, vendor charges, and other expenses against the maintenance job that caused them. Keep estimated and actual costs separate, preserve the cost history after a job closes, and make totals traceable to individual entries. Validate currency and non-negative amount inputs before saving.

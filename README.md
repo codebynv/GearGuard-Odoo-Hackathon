@@ -404,3 +404,8 @@ Track vendor service requests with the affected asset, reported issue, assigned 
 ## Maintenance Cost Tracking
 
 Record labor, parts, vendor charges, and other expenses against the maintenance job that caused them. Keep estimated and actual costs separate, preserve the cost history after a job closes, and make totals traceable to individual entries. Validate currency and non-negative amount inputs before saving.
+
+
+## Asset Warranty Expiry Workflow
+
+Track warranty start and end dates for each asset and make upcoming expiries visible before they pass. Distinguish warranty coverage from an active maintenance contract, and retain claim references and outcomes against the asset record. Validate date ranges and avoid treating an expired warranty as eligible for a new claim.

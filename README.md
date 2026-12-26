@@ -409,3 +409,8 @@ Record labor, parts, vendor charges, and other expenses against the maintenance 
 ## Asset Warranty Expiry Workflow
 
 Track warranty start and end dates for each asset and make upcoming expiries visible before they pass. Distinguish warranty coverage from an active maintenance contract, and retain claim references and outcomes against the asset record. Validate date ranges and avoid treating an expired warranty as eligible for a new claim.
+
+
+## Preventive Inspection Scheduling
+
+Define inspection intervals by asset type or risk level and calculate the next due date from the last completed inspection. Surface overdue and upcoming inspections separately, retain completion notes, and avoid generating duplicate schedules when an inspection is rescheduled. Validate interval and date inputs before saving.

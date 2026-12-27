@@ -414,3 +414,8 @@ Track warranty start and end dates for each asset and make upcoming expiries vis
 ## Preventive Inspection Scheduling
 
 Define inspection intervals by asset type or risk level and calculate the next due date from the last completed inspection. Surface overdue and upcoming inspections separately, retain completion notes, and avoid generating duplicate schedules when an inspection is rescheduled. Validate interval and date inputs before saving.
+
+
+## Asset Handover Tracking
+
+Record asset handovers with the releasing person, receiving person, timestamp, condition, and relevant notes. Require confirmation from the responsible parties where the process calls for it, and retain the handover history for audits. Validate that the asset is eligible for transfer before changing its assigned custodian or location.

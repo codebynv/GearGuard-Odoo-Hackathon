@@ -419,3 +419,8 @@ Define inspection intervals by asset type or risk level and calculate the next d
 ## Asset Handover Tracking
 
 Record asset handovers with the releasing person, receiving person, timestamp, condition, and relevant notes. Require confirmation from the responsible parties where the process calls for it, and retain the handover history for audits. Validate that the asset is eligible for transfer before changing its assigned custodian or location.
+
+
+## Maintenance Downtime Reporting
+
+Track downtime from the point an asset becomes unavailable until it is returned to service. Separate planned maintenance windows from unplanned breakdowns, record the cause and resolution, and calculate downtime using consistent timestamps. Use the history to identify recurring failures and assets with unusually high service interruptions.

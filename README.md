@@ -424,3 +424,8 @@ Record asset handovers with the releasing person, receiving person, timestamp, c
 ## Maintenance Downtime Reporting
 
 Track downtime from the point an asset becomes unavailable until it is returned to service. Separate planned maintenance windows from unplanned breakdowns, record the cause and resolution, and calculate downtime using consistent timestamps. Use the history to identify recurring failures and assets with unusually high service interruptions.
+
+
+## Maintenance Service-Level Tracking
+
+Define response and resolution targets for maintenance requests according to priority and service agreement. Record the timestamps used for each target, identify paused periods consistently, and surface approaching or breached deadlines to the responsible team. Keep the target and actual duration visible in maintenance history for review.

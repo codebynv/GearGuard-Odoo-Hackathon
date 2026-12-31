@@ -434,3 +434,8 @@ Define response and resolution targets for maintenance requests according to pri
 ## Spare Part Reorder Thresholds
 
 Set reorder thresholds for frequently used spare parts using expected usage and replenishment lead time. Show current available stock separately from reserved quantities, and flag items that fall below their reorder point. Validate stock adjustments and avoid creating duplicate purchase requests for the same shortage.
+
+
+## Asset Condition Assessment
+
+Capture an asset's condition during inspection using a consistent set of condition states and supporting notes. Record the assessor and assessment date, preserve previous assessments for trend review, and trigger follow-up when a critical issue is found. Keep condition status distinct from operational availability.

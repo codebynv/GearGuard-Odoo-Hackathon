@@ -429,3 +429,8 @@ Track downtime from the point an asset becomes unavailable until it is returned 
 ## Maintenance Service-Level Tracking
 
 Define response and resolution targets for maintenance requests according to priority and service agreement. Record the timestamps used for each target, identify paused periods consistently, and surface approaching or breached deadlines to the responsible team. Keep the target and actual duration visible in maintenance history for review.
+
+
+## Spare Part Reorder Thresholds
+
+Set reorder thresholds for frequently used spare parts using expected usage and replenishment lead time. Show current available stock separately from reserved quantities, and flag items that fall below their reorder point. Validate stock adjustments and avoid creating duplicate purchase requests for the same shortage.

@@ -439,3 +439,8 @@ Set reorder thresholds for frequently used spare parts using expected usage and 
 ## Asset Condition Assessment
 
 Capture an asset's condition during inspection using a consistent set of condition states and supporting notes. Record the assessor and assessment date, preserve previous assessments for trend review, and trigger follow-up when a critical issue is found. Keep condition status distinct from operational availability.
+
+
+## Asset Disposal and Retirement
+
+Treat asset retirement as a controlled lifecycle transition with a reason, approval where required, and an effective date. Prevent retired assets from appearing in active maintenance queues while retaining their service and cost history. Record disposal or transfer details so reports can distinguish inactive assets from assets temporarily unavailable.
